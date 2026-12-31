@@ -1,0 +1,3 @@
+[submodule "skills/vendored"]
+	path = skills/vendored
+	url = https://github.com/Inventory-Sales-and-Marketing/dup-skills-a.git
